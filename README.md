@@ -37,3 +37,18 @@ flowchart LR
 4. Document the actual Livox Mid-360, RK3588 and PX4 integration when available.
 
 Existing open-source projects will be credited and their licenses respected. This is an AI-assisted starter, not a verified autonomous flight system. Never interpret synthetic experiment results as real flight results.
+
+## Synthetic baseline / 合成数据基线
+
+Python 3.8+; no third-party dependencies.
+
+| Metric | Result |
+| --- | ---: |
+| Samples | 4 |
+| Position RMSE | 0.122474 m |
+| Maximum error | 0.200000 m |
+| Estimated traveled distance | 3.100000 m |
+
+CSV columns: `time_s,ref_x,ref_y,ref_z,est_x,est_y,est_z`. Reference and estimated samples must already be synchronized and expressed in the same Cartesian frame and metric units. This is raw pointwise error, not an automatically aligned trajectory metric.
+
+Use the [experiment template](docs/experiment-template.md) when collecting real results.
